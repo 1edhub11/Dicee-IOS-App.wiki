@@ -1,3 +1,5 @@
-this app allows you to use the functions of dice without having them physically 
+Welcome to EdHub!
 
-The app is based on a simple randomizer and is written on the latest version of Swift using the Xcode program
+This repository is based on several projects that are not of great benefit to society, but have the properties of randomizing and technical simplicity 
+
+the projects are written in the latest version of Swift using the Xcode program
